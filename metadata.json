@@ -1,0 +1,6 @@
+{
+  "name": "AI Color Mixing Assistant",
+  "description": "Analyze pixel colors from uploaded images or the live camera feed to calculate dominant colors, and automatically determine precise base-paint mixing ratios to recreate them.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
